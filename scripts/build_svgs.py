@@ -274,9 +274,9 @@ def hero():
         svg.add(f'<line x1="{x - 16}" y1="0" x2="{x - 16}" y2="{nav_h}" stroke="{RULE}"/>')
         svg.add(svg.text(x, 46, label, 17, "b", GREEN if label == "contact" else INK))
     svg.add(f'<line x1="{cells[-1][1] + measure("contact", "b", 17) + 16}" y1="0" x2="{cells[-1][1] + measure("contact", "b", 17) + 16}" y2="{nav_h}" stroke="{RULE}"/>')
-    svg.add(f'<line x1="904" y1="0" x2="904" y2="{nav_h}" stroke="{RULE}"/>')
-    svg.add(svg.text(924, 46, "berlin, de", 16, "s", MUTED))
-    svg.add(f'<rect x="1000" y="0" width="200" height="{nav_h}" fill="{GREEN}"/>', svg.text(1020, 46, "brande5.com", 17, "b", "#fff"),
+    svg.add(f'<line x1="870" y1="0" x2="870" y2="{nav_h}" stroke="{RULE}"/>')
+    svg.add(svg.text(890, 46, "hyderabad, in", 16, "s", MUTED))
+    svg.add(f'<rect x="1000" y="0" width="200" height="{nav_h}" fill="{GREEN}"/>', svg.text(1020, 46, "open to work", 17, "b", "#fff"),
             arrow(1150, 46, 11, "#fff"))
     # wordmark
     size = fit_size("BHARATH", "w", 1100, 200)
@@ -284,14 +284,14 @@ def hero():
     svg.add(wm)
     svg.add(f'<line x1="0" y1="300" x2="{W}" y2="300" stroke="{RULE}"/><line x1="{split}" y1="300" x2="{split}" y2="{H}" stroke="{RULE}"/>')
     # lower left
-    svg.add(scramble(svg, 26, 340, "yadav@berlin", 15, GREEN, 0.4, cycle, 1))
-    svg.add(blink_square(26 + measure("yadav@berlin", "m", 15) + 8, 329, 11))
+    svg.add(scramble(svg, 26, 340, "yadav@hyderabad", 15, GREEN, 0.4, cycle, 1))
+    svg.add(blink_square(26 + measure("yadav@hyderabad", "m", 15) + 8, 329, 11))
     svg.add(scramble(svg, split - 26, 340, "10+_yrs.exp", 15, GREEN, 0.9, cycle, 2, anchor="end"))
     hs = fit_size("marketer-developer-", "s", split - 52, 66)
     svg.add(svg.text(24, 470, "marketer-developer-", hs, "s", INK, None, ' letter-spacing="-1"'))
     svg.add(svg.text(24, 470 + hs * 1.02, "generalist/", hs, "s", INK, None, ' letter-spacing="-1"'))
     # lower right
-    body, _ = svg.para(split + 22, 350, "Senior performance marketer and full-stack developer. Ex Google Operations Center. Founder of Brand E5.",
+    body, _ = svg.para(split + 22, 350, "Performance marketer, full-stack developer and project manager. Ex Google, Genpact and Harphil.",
                        25, W - split - 44, 34, "s", MUTED)
     svg.add(body)
     svg.add(f'<line x1="{split}" y1="478" x2="{W}" y2="478" stroke="{RULE}"/>')
@@ -308,7 +308,7 @@ def hero():
                   f'values="0 0;0 0;4 -4;4 -4;0 0;0 0" keyTimes="0;{n(hover[0] / cycle)};{n((hover[0] + .2) / cycle)};{n(hover[1] / cycle)};{n((hover[1] + .2) / cycle)};1"/>'))
     path = ease_path([(0, 1230, 640), (3.6, 1230, 640), (5.0, 1020, 540), (7.8, 1060, 548), (9.2, 1240, 470), (12, 1240, 470)], cycle)
     svg.add(ghost_cursor(path, cycle))
-    svg.save("hero.svg", "Bharath Yadav: senior performance marketer, full-stack developer, generalist. Ex Google Operations Center. Founder of Brand E5.")
+    svg.save("hero.svg", "Bharath Yadav: performance marketer, full-stack developer and project manager, generalist. Ex Google, Genpact and Harphil.")
 
 
 # ------------------------------------------------------------------ hover grid
@@ -403,7 +403,7 @@ def functions():
     svg.add(f'<line x1="0" y1="{head}" x2="{W}" y2="{head}" stroke="{RULE}"/>')
     cols = [
         ("dev.market()", "Google Ads, Meta Ads, SEM, SEO and analytics. Campaigns planned around intent and measured to the click.", (GREEN, PINK)),
-        ("dev.build()", "Full-stack apps in .NET, C# and Angular on PostgreSQL. HRMS, rental platforms, CRMs and client sites.", (YELLOW, ORANGE)),
+        ("dev.build()", "Full-stack apps in Angular, TypeScript and C# on PostgreSQL. HRMS, rental platforms, CRMs and client sites.", (YELLOW, ORANGE)),
         ("dev.automate()", "n8n workflows and local LLMs on Ollama that turn raw data into reports, with no human in the loop.", (PURPLE, LILAC)),
     ]
     tile_h = 230
@@ -431,16 +431,17 @@ def functions():
         svg.add(scramble(svg, ox + 24, head + tile_h + 44, label, 15, MUTED, 0.3 + i * 0.4, cycle, 10 + i))
         body, _ = svg.para(ox + 24, head + tile_h + 92, text, 23, 352, 31, "s", INK)
         svg.add(body)
-    svg.save("functions.svg", "What I do: marketing (Google Ads, Meta Ads, SEM, SEO), building (.NET, C#, Angular, PostgreSQL), automating (n8n, Ollama)")
+    svg.save("functions.svg", "What I do: marketing (Google Ads, Meta Ads, SEM, SEO), building (Angular, TypeScript, C#, PostgreSQL), automating (n8n, Ollama)")
 
 
 # ------------------------------------------------------------------ experience
 def experience():
     rows = [
-        ("google-operations-center/", "Digital Media Consultant", None),
-        ("genpact/", "", None),
-        ("harphil/", "Operations Manager", None),
-        ("brand-e5/", "Founder, since 2016", "now"),
+        ("harphil/", "Project Manager", None),
+        ("genpact/", "Team Lead, Accounts Receivable", None),
+        ("google/", "Digital Media Consultant", None),
+        ("genpact/", "Collections Specialist", None),
+        ("sutherland/", "Process Consultant, Uber", None),
     ]
     head, rh = 120, 96
     W, H = 1200, head + rh * len(rows)
@@ -476,14 +477,14 @@ def experience():
         svg.add(arrow(1140, y0 + 60, 14, INK,
                       f'<animateTransform attributeName="transform" type="translate" additive="sum" dur="{cycle}s" repeatCount="indefinite" calcMode="discrete" '
                       f'values="{";".join(vals)}" keyTimes="{";".join(str(k) for k in kts)}"/>'))
-    svg.save("experience.svg", "Where I worked: Google Operations Center (Digital Media Consultant), Genpact, Harphil (Operations Manager), Brand E5 (Founder, since 2016)")
+    svg.save("experience.svg", "Where I worked: Harphil (Project Manager), Genpact (Team Lead, Accounts Receivable), Google (Digital Media Consultant), Genpact (Collections Specialist), Sutherland (Process Consultant, Uber)")
 
 
 # ------------------------------------------------------------------ toolkit
 def toolkit():
     tools = [
         ("Google Ads", GREEN), ("Meta Ads", GREEN), ("SEM / PPC", GREEN), ("SEO", GREEN), ("Google Analytics", GREEN), ("Content strategy", GREEN),
-        ("C#", PURPLE), (".NET Core", PURPLE), ("Angular", PURPLE), ("TypeScript", PURPLE), ("JavaScript", PURPLE), ("Python", PURPLE),
+        ("C#", PURPLE), ("REST APIs", PURPLE), ("Angular", PURPLE), ("TypeScript", PURPLE), ("JavaScript", PURPLE), ("Python", PURPLE),
         ("PostgreSQL", ORANGE), ("SQL Server", ORANGE), ("AWS", ORANGE), ("Firebase", ORANGE), ("Linux", ORANGE), ("HTML / CSS", ORANGE),
         ("n8n", PINK), ("Ollama", PINK), ("LLM pipelines", PINK), ("Salesforce", PINK), ("Social media", GREEN), ("Operations", PINK),
     ]
@@ -577,11 +578,11 @@ def client_card(name, domain, industry, work, seed, mine=False):
 # ------------------------------------------------------------------ certifications
 def certs():
     items = [
+        ("management", "KPMG PM Prodegree", "Certificate of Excellence", PINK),
+        ("management", "Harvard ManageMentor", "Project Management", PINK),
         ("engineering", "Full Stack .NET", "with Angular", PURPLE),
         ("google", "Google Ads Search", "Professional", GREEN),
-        ("google", "Google Analytics", "Professional", GREEN),
         ("operations", "Lean Six Sigma", "Yellow Belt", ORANGE),
-        ("management", "Harvard Mentor", "Project Management", PINK),
     ]
     head, cw, ch = 120, 240, 180
     W, H, cycle = 1200, head + ch, 7.5
@@ -612,12 +613,12 @@ def contact():
     svg.add(svg.text(22, 186, "lets-build-", hs, "s", INK, None, ' letter-spacing="-2"'),
             svg.text(22, 186 + hs * 1.0, "something/", hs, "s", INK, None, ' letter-spacing="-2"'))
     svg.add(f'<line x1="{split}" y1="0" x2="{split}" y2="{H}" stroke="{RULE}"/>')
-    body, _ = svg.para(split + 22, 72, "Open to roles that need someone who wears many hats: marketing, engineering, automation and operations.",
+    body, _ = svg.para(split + 22, 72, "Open to roles that need someone who wears many hats: project management, marketing, engineering and automation.",
                        24, W - split - 44, 33, "s", MUTED)
     svg.add(body)
-    body2, _ = svg.para(split + 22, 262, "Or bring your project to Brand E5.", 24, W - split - 44, 33, "s", INK)
+    body2, _ = svg.para(split + 22, 262, "Based in Hyderabad, open to relocation and remote roles.", 24, W - split - 44, 33, "s", INK)
     svg.add(body2)
-    svg.save("contact.svg", "Let's build something. Open to multi-hat roles across marketing, engineering, automation and operations. Projects welcome at Brand E5.")
+    svg.save("contact.svg", "Let's build something. Open to multi-hat roles across project management, marketing, engineering and automation. Based in Hyderabad, open to relocation and remote roles.")
 
 
 def button(name, label, primary, seed):
@@ -638,7 +639,7 @@ def footer():
     wm, _ = wordmark(svg, "YADAV", 22, 226, size, cycle, start=0.5, hold=9.0, flick=(1, 3), colors=(GREEN, BRIGHT, PURPLE))
     svg.add(wm)
     svg.add(f'<line x1="0" y1="250" x2="{W}" y2="250" stroke="{RULE}"/>')
-    svg.add(svg.text(24, 276, "bharath yadav · berlin · brande5.com", 13, "m", MUTED))
+    svg.add(svg.text(24, 276, "bharath yadav · hyderabad, india · open to relocation", 13, "m", MUTED))
     svg.add(svg.text(W - 24, 276, "pure svg, zero javascript", 13, "m", MUTED, "end"))
     svg.save("footer.svg", "Yadav")
 
@@ -656,19 +657,18 @@ if __name__ == "__main__":
     header("head-builds.svg", "featured-builds/", "shipped.list()", 60)
     build_card("build-wgfinder.svg", "wgfinder/", "flatsingermany.com",
                "Rental platform for German cities: listings, visit bookings, contracts, complaints and payments.",
-               ["Angular", ".NET Core", "PostgreSQL", "AWS"], 61)
+               ["Angular", "REST APIs", "PostgreSQL", "AWS"], 61)
     build_card("build-visionm.svg", "visionm-hrms/", "visionm.in",
                "Enterprise HR system: attendance, leave, payroll, recruitment and training, with role-based access.",
-               [".NET Web API", "Angular", "PostgreSQL", "JWT"], 62)
+               ["Web API", "Angular", "PostgreSQL", "JWT"], 62)
     build_card("build-ai.svg", "ai-pipelines/", "n8n + ollama",
-               "Workflows that run data through local LLMs (Hermes, Mistral) for private, offline extraction and reporting.",
+               "RAG document Q&A, automated reporting and email and ticket triage on local LLMs via Ollama.",
                ["n8n", "Ollama", "Python", "REST"], 63, link=False)
     build_card("build-crm.svg", "internal-crm/", "operations",
-               "Task assignment, workflow automation and reporting, wired into Salesforce Service Cloud for routing and SLAs.",
-               [".NET Core", "Angular", "SQL Server", "Salesforce"], 64, link=False)
+               "Task assignment, workflow automation and reporting. Replaced Salesforce Service Cloud to cut costs.",
+               ["Angular", "SQL Server", "REST APIs", "Salesforce migration"], 64, link=False)
     header("head-clients.svg", "client-work/", "built.and.marketed()", 70)
     clients = [
-        ("brande5.com", "Digital marketing, web and AI", "My company: brand, website, growth", True),
         ("flatsingermany.com", "Real estate and rentals", "Full-stack app, booking engine, payments", False),
         ("dhanalakshmigroup.com", "Construction and interiors", "Website design and development, SEO", False),
         ("vdesignss.com", "Branding and signage", "Website build, digital marketing", False),
@@ -676,6 +676,7 @@ if __name__ == "__main__":
         ("sukridha.com", "Business services", "Planning, deployment, marketing", False),
         ("harphil.com", "Corporate services", "Website, email domain, digital presence", False),
         ("ayattih.com", "Business services", "Setup, management, marketing", False),
+        ("rudracreationsdesign.com", "Design services", "Website build and management", False),
     ]
     for i, (d, ind, work, mine) in enumerate(clients):
         client_card(f"client-{i + 1}.svg", d, ind, work, 71 + i, mine)
@@ -684,5 +685,5 @@ if __name__ == "__main__":
     contact()
     button("btn-linkedin.svg", "linkedin", True, 1)
     button("btn-email.svg", "email me", False, 2)
-    button("btn-brande5.svg", "brande5.com", False, 3)
+    button("btn-portfolio.svg", "portfolio", False, 3)
     footer()
