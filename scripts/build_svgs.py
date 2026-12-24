@@ -676,7 +676,6 @@ if __name__ == "__main__":
         ("sukridha.com", "Business services", "Planning, deployment, marketing", False),
         ("harphil.com", "Corporate services", "Website, email domain, digital presence", False),
         ("ayattih.com", "Business services", "Setup, management, marketing", False),
-        ("rudracreationsdesign.com", "Design services", "Website build and management", False),
     ]
     for i, (d, ind, work, mine) in enumerate(clients):
         client_card(f"client-{i + 1}.svg", d, ind, work, 71 + i, mine)

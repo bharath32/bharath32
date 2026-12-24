@@ -20,7 +20,6 @@
 <a href="https://sukridha.com"><img src="./assets/client-5.svg" width="49.6%" alt="sukridha.com"/></a>
 <a href="https://harphil.com"><img src="./assets/client-6.svg" width="49.6%" alt="harphil.com"/></a>
 <a href="https://ayattih.com"><img src="./assets/client-7.svg" width="49.6%" alt="ayattih.com"/></a>
-<a href="https://rudracreationsdesign.com"><img src="./assets/client-8.svg" width="49.6%" alt="rudracreationsdesign.com"/></a>
 
 <img src="./assets/head-activity.svg" width="100%" alt="GitHub activity"/>
 <img src="https://github-readme-stats.vercel.app/api?username=bharath32&show_icons=true&bg_color=e9edec&title_color=000000&text_color=58635b&icon_color=08872b&ring_color=08872b&border_color=d2d9d4&border_radius=0" width="49.6%" alt="GitHub stats"/>
